@@ -27,4 +27,8 @@ The rationale is that for many problems, particularly in more complicated domain
 ## The Real Word Case
 The mentioned interface does not match to the SOLID rules as the interface contains two responsibilities like seen on the picture: 
 ![CQ](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/CQRS_forInterface.PNG)
+## **QUERY** Concept
+There is not only the query which holds the identifier of the needed data, but also some additional information.
+**QUERY (data identifier, filter, parameters) -> SERVER**
+## **COMMAND** Concept
 
