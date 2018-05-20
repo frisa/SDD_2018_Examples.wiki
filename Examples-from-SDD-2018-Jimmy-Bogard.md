@@ -38,6 +38,7 @@ INPUT -> REQUEST_HANDLER -> OUTPUT
 
 there are some open source libraries like MediatR.
 The modeling of the INPUT and OUTPUT has been done.
+
 ![1](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/QueryInputModel.PNG)
 ![2](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/QueryOutputModel.PNG)
 ![3](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/QueryDataModel.PNG)
