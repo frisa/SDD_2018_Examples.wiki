@@ -15,7 +15,7 @@ For the complex and long developed applications with such a layering there are s
 
 The interface become too complex and there is not way how to solve the complexity in the future (make like service class) to split the functionality to different objects.
 
-Defactoring to get the understanding
+## Defactoring of the layered application
 The removing all patterns, hardcoded all necessary logic and colapse all layers to the control layer (MVC). The application does just two functions (GET / POST).
 ![BaseLogicInApp](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/WebAppGetPost.PNG)
 
