@@ -7,5 +7,8 @@ The unclear application which is done by 20k lines of code needs go throw all tr
 N-tier architecture is also called multi-tier architecture because the software is constructed to have the processing, data management, and presentation functions physically and logically separated. hat means that these different functions are hosted on several machines or clusters, ensuring that services are provided without resources being shared.
 1. Presentation-tier: is the user interface which main task is the transform information to something what user can understand.
 2. Business-tier: This layer makes the business logic of the application like: processing commands, doing calculations, evaluations and so on.
-3. Data-tier: Is the persistence layer which is responsible to store and get the data from database or files. 
+3. Data-tier: Is the persistence layer which is responsible to store and get the data from database or files. It can consist of Repository and DAL (Data Access Layer)
 ![nTierArchitecture](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/nTierLayeredApplication.PNG)
+For the complex and long developed applications with such a layering there are some cracks int the source like for example following interface of the repository which reads the Person according the ID:
+https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/RWCPersonInterface.PNG
+The interface become too complex and there is not way how to solve the complexity in the future (make like service class) to split the functionality to different objects.
