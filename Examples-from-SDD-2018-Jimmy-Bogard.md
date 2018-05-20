@@ -10,5 +10,7 @@ N-tier architecture is also called multi-tier architecture because the software 
 3. Data-tier: Is the persistence layer which is responsible to store and get the data from database or files. It can consist of Repository and DAL (Data Access Layer)
 ![nTierArchitecture](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/nTierLayeredApplication.PNG)
 For the complex and long developed applications with such a layering there are some cracks int the source like for example following interface of the repository which reads the Person according the ID:
-![nTierArchitecture](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/RWCPersonInterface.PNG)
+
+![RWCPersonInterface](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/RWCPersonInterface.PNG)
+
 The interface become too complex and there is not way how to solve the complexity in the future (make like service class) to split the functionality to different objects.
