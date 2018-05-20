@@ -12,3 +12,4 @@ The application is split to layers which encapsulate the following tasks:
 1. **View** (Presentation Layer/UI) - The layer represents presentation of data to the customer. For the C# the layer is written in XAML together with the partial class which (code is joined with markup when the code is markup-compiled)
 2. **ViewModel** - holds the state of the application, implements the INotifyPropertyChanged and INotifyCollectionChanged.
 3. **Model** (Bussines Logic/ Data)
+
