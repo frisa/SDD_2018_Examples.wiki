@@ -2,4 +2,10 @@
 The initial problem is the increasing complexity of the software during the development which end in the "Big Ball of Mud". This problem can partly solved to split it to smaller parts like micro-services, but the intention of the presentation is also showing where the original problem comes from.
 ## Real World Case: Layered web application 
 The unclear application which is done by 20k lines of code needs go throw all traditional layers to serve one request from the user.
-![Traditionaly layered application](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/TheLayeredApplication20k.PNG) 
+![Traditionaly layered application](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/TheLayeredApplication20k.PNG)
+## Traditional approach: n-Tier(n-Layer) layered application
+N-tier architecture is also called multi-tier architecture because the software is constructed to have the processing, data management, and presentation functions physically and logically separated. hat means that these different functions are hosted on several machines or clusters, ensuring that services are provided without resources being shared.
+1. Presentation-tier: is the user interface which main task is the transform information to something what user can understand.
+2. Business-tier: This layer makes the business logic of the application like: processing commands, doing calculations, evaluations and so on.
+3. Data-tier: Is the persistence layer which is responsible to store and get the data from database or files. 
+![nTierArchitecture](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/nTierLayeredApplication.PNG)
