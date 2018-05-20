@@ -37,6 +37,7 @@ model of handling of query looks like:
 INPUT -> REQUEST_HANDLER -> OUTPUT
 
 there are some open source libraries like MediatR.
+The modeling of the INPUT and OUTPUT has been done.
 
 ## **COMMAND** Concept
 
