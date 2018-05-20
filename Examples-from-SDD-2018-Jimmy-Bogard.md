@@ -16,6 +16,12 @@ For the complex and long developed applications with such a layering there are s
 The interface become too complex and there is not way how to solve the complexity in the future (make like service class) to split the functionality to different objects.
 
 ## Defactoring of the layered application
-The removing all patterns, hardcoded all necessary logic and colapse all layers to the control layer (MVC). The application does just two functions (GET / POST).
+The removing all patterns, hardcoded all necessary logic and colapse all layers to the control layer (MVC). The application does just two functions:
+GET - The request the data which needs to be shown to the user
+POST - The request the data to be stored on the server.
+so **the application is in fact just showing the data and manipulating data**
 ![BaseLogicInApp](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/WebAppGetPost.PNG)
+## CQRS (Command Query Responsibility Segregation)
+The rationale is that for many problems, particularly in more complicated domains, having the same conceptual model for commands and queries leads to a more complex model. **The idea is instead keep the same layers for Commands and Queries the architecture can be split to two different models for Command and Query** see:
+![CQSR](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/CQSR.PNG)
 
