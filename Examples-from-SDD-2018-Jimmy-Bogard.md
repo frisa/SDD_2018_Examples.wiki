@@ -29,6 +29,14 @@ The mentioned interface does not match to the SOLID rules as the interface conta
 ![CQ](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/CQRS_forInterface.PNG)
 ## **QUERY** Concept
 There is not only the query which holds the identifier of the needed data, but also some additional information.
+
 **QUERY (data identifier, filter, parameters) -> SERVER**
+
+model of handling of query looks like:
+
+INPUT -> REQUEST_HANDLER -> OUTPUT
+
+there are some open source libraries like MediatR.
+
 ## **COMMAND** Concept
 
