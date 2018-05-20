@@ -24,4 +24,7 @@ so **the application is in fact just showing the data and manipulating data**
 ## CQRS (Command Query Responsibility Segregation)
 The rationale is that for many problems, particularly in more complicated domains, having the same conceptual model for commands and queries leads to a more complex model. **The idea is instead keep the same layers for Commands and Queries the architecture can be split to two different models for Command and Query** see:
 ![CQSR](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/CQSR.PNG)
+## The Real Word Case
+The mentioned interface does not match to the SOLID rules as the interface contains two responsibilities like seen on the picture: 
+![CQ](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/CQRS_forInterface.PNG)
 
