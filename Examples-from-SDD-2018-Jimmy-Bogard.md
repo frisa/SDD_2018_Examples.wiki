@@ -46,4 +46,6 @@ The modeling of the INPUT and OUTPUT has been done.
 ORM - Object Relational Mapping 
 
 ## **COMMAND** Concept
+The input to the command is the binding of the Entity to the Form, but the listing of the properties in the Bind command leads to the problems as they needs to match the fields in the entity.
+
 
