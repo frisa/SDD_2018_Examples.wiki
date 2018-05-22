@@ -46,8 +46,7 @@ Convert the interface of a class into another interface clients expect. Adapter 
 ![8](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/UMLAdapterDesignPattern.gif)
 
 ## Abstract Factory Pattern
-Provide an interface for creating families of related or dependent objects without specifying their concrete classes.
-Abstract Factory pattern lets a class defer instantiation to subclasses. To name the method more descriptively, it can be named as Factory and Product Family Method.
+The abstract factory pattern provides a way to encapsulate a group of individual factories that have a common theme without specifying their concrete classes.[1] In normal usage, the client software creates a concrete implementation of the abstract factory and then uses the generic interface of the factory to create the concrete objects that are part of the theme. The client doesn't know (or care) which concrete objects it gets from each of these internal factories, since it uses only the generic interfaces of their products.[1] This pattern separates the details of implementation of a set of objects from their general usage and relies on object composition, as object creation is implemented in methods exposed in the factory interface.
 
 ![9](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/UMLAbstractFactoryPattern.png)
 
