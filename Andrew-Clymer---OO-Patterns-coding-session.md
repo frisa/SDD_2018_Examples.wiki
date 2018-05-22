@@ -29,7 +29,9 @@ Four terms always associated with the command pattern are command, receiver, inv
 ![5](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/UMLCommandDesignPattern.gif)
 
 ## Observer Design Pattern
-Observer Pattern's intent is to define a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
+The observer pattern is a software design pattern in which an object, called the subject, maintains a list of its dependents, called observers, and notifies them automatically of any state changes, usually by calling one of their methods.
+It is mainly used to implement distributed event handling systems, in "event driven" software. Most modern languages such as C# have built in "event" constructs which implement the observer pattern components, for easy programming and short code.
+The observer pattern is also a key part in the familiar model–view–controller (MVC) architectural pattern.[1] The observer pattern is implemented in numerous programming libraries and systems, including almost all GUI toolkits.
 
 ![6](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/UMLObserverDesignPattern.gif)
 
