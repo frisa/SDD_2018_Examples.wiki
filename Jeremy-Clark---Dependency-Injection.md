@@ -93,3 +93,13 @@ cached decorator:
 * UNITY, 
 * LATE_BINDING !!!!!!!!!!!!!!!!!!!!! EXE + DLL + CONFIGURATION
 * BOOTSTRAPER
+
+## Advantages
+* 1. Extensibility
+* 1. Late Binding
+* 1. Parallel Development
+* 1. Maintainability
+* 1. Testability
+
+• Adherence to S.O.L.I.D. Design Principles.
+
