@@ -48,4 +48,5 @@ ORM - Object Relational Mapping
 ## **COMMAND** Concept
 The input to the command is the binding of the Entity to the Form, but the listing of the properties in the Bind command leads to the problems as they needs to match the fields in the entity.
 
+![4](https://github.com/frisa/SDD_2018_Examples/blob/master/_assets/CommandModeling.PNG)
 
